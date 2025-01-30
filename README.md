@@ -1,5 +1,7 @@
 # Exe QUacker
 
+NOTE: The script is less stable with V2 simulators compared to V1 simulators. I intend to update the script to increase accuracy with V2 simulations.
+
 I have changed the script to run on a local simulation instead of on IBM's quantum computers.
 
 This is a rewrite of one of my previous projects for qiskit. I have acutally tested this program on a quantum computer. Quantum Error Correction has not been implemented, instead I increased the amount of times the circuit is run on a quantum computer. I am planning on adding error suppression soon, so the script can run for less time.
